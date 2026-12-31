@@ -1,0 +1,57 @@
+name: V8 sinovlari
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  ps51:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Windows PowerShell 5.1
+        shell: powershell
+        run: |
+          $PSVersionTable.PSVersion
+          powershell -NoProfile -ExecutionPolicy Bypass -File .\tekshiruv.ps1
+          exit $LASTEXITCODE
+      - name: PowerShell 3.0 sintaksis mosligi (statik)
+        if: always()
+        shell: powershell
+        run: |
+          Install-Module PSScriptAnalyzer -RequiredVersion 1.22.0 -Scope CurrentUser -Force
+          $s = @{ IncludeRules = @('PSUseCompatibleSyntax'); Rules = @{ PSUseCompatibleSyntax = @{ Enable = $true; TargetVersions = @('3.0', '5.1') } } }
+          $x = @(Get-ChildItem -Recurse -Include *.ps1, *.psm1 | ForEach-Object { Invoke-ScriptAnalyzer -Path $_.FullName -Settings $s })
+          $x | Format-Table ScriptName, Line, Message
+          if ($x.Count -gt 0) { exit 1 }
+      - name: PowerShell 2.0 (faqat dvigatel mavjud bo'lsa)
+        if: always()
+        shell: powershell
+        run: |
+          # GitHub 'Stop' rejimida 2>$null ham native stderr da qadamni yiqitadi
+          $ErrorActionPreference = 'Continue'
+          $v = powershell -Version 2 -NoProfile -Command '$PSVersionTable.PSVersion.Major' 2>$null
+          if ("$v" -ne "2") {
+            "PowerShell 2.0 TEKSHIRILMADI: runner da v2 dvigateli yo'q." | Tee-Object -FilePath $env:GITHUB_STEP_SUMMARY -Append
+            Write-Host "::warning::PowerShell 2.0 tekshirilmadi"
+            exit 0
+          }
+          powershell -Version 2 -NoProfile -ExecutionPolicy Bypass -File .\tekshiruv.ps1
+          exit $LASTEXITCODE
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: test-natija
+          path: TEST-NATIJA.txt
+  pwsh7:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: PowerShell 7 (Windows Server; Windows 10/11 EMAS)
+        shell: pwsh
+        run: |
+          pwsh -NoProfile -File .\tekshiruv.ps1
+          exit $LASTEXITCODE
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: test-natija-pwsh7
+          path: TEST-NATIJA.txt

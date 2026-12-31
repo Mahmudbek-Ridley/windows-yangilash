@@ -1,0 +1,129 @@
+DIQQAT: BU LINUX SINOVI, WINDOWS SINOVI EMAS.
+Sinov: 12/25/2026 09:33:20
+PowerShell: 7.4.6; OS: Unix 6.18.44.5705
+
+--- Statik tekshiruvlar
+[O'TDI] Sintaksis: cpu.psm1
+[O'TDI] Sintaksis: diagnostika.psm1
+[O'TDI] Sintaksis: ilova.psm1
+[O'TDI] Sintaksis: iso.psm1
+[O'TDI] Sintaksis: nazorat.ps1
+[O'TDI] Sintaksis: platforma.psm1
+[O'TDI] Sintaksis: tekshiruv.ps1
+[O'TDI] Sintaksis: tiklash.ps1
+[O'TDI] Sintaksis: xavfsizlik.psm1
+[O'TDI] Sintaksis: yangilash.ps1
+[O'TDI] Sintaksis: yukla.ps1
+[O'TDI] PowerShell 2.0 da yo'q konstruksiyalar ishlatilmagan (statik qidiruv)
+
+--- Modullar va C#
+[O'TDI] Modullar takror yuklanadi
+[O'TDI] native.cs kompilyatsiyasi va takror chaqiruv
+[O'TDI] cpuid.cs kompilyatsiyasi
+[O'TKAZILDI: Windows kerak] kernel32: SSE2 va firmware kodi
+[O'TKAZILDI: Windows kerak] CPUID haqiqiy bajarilishi (SSE2 belgisi)
+
+--- Windows versiyalari va rasmiy yo'l
+[O'TDI] Windows 10 -> Windows 11
+[O'TDI] Windows 7: o'rnatish yo'li yo'q, apparat bahosi bor
+[O'TDI] Windows 8, 8.1, 11, Server, noma'lum: maqsad yo'q
+[O'TDI] 32-bit va eski build rad etiladi
+
+--- [S4-S5] TPM
+[O'TDI] So'rov xatosi 'TPM yo'q' deb hisoblanmaydi
+[O'TDI] Muvaffaqiyatli bo'sh so'rov -> yo'q; Windows 7 da UNKNOWN
+[O'TDI] Versiya, 2.0, Enabled, Ready alohida
+[O'TDI] [S4] TPM mavjud emas -> QISMAN MOS
+[O'TDI] [S5] TPM UNKNOWN -> ANIQLANMADI
+[O'TDI] TPM 1.2 -> MOS EMAS
+
+--- [S6-S7] Secure Boot
+[O'TDI] UEFI: yoqilgan / o'chiq / qo'llamaydi / noma'lum
+[O'TDI] Cmdlet va reyestr manbalari
+[O'TDI] Legacy BIOS va noma'lum firmware
+[O'TDI] [S6] Secure Boot o'chiq, imkoniyat bor -> MOS
+[O'TDI] [S7] Secure Boot UNKNOWN -> ANIQLANMADI
+
+--- [S8-S9] CPU (rasmiy sahifalardagi qoidalar)
+[O'TDI] CPU jadvali (25 model)
+[O'TDI] [S8] Qo'llab-quvvatlanmaydigan CPU -> MOS EMAS
+[O'TDI] [S9] Noma'lum CPU -> ANIQLANMADI, maqsad bo'lsa ham to'siq bor
+[O'TDI] POPCNT yo'q -> MOS EMAS; noma'lum -> ANIQLANMADI
+[O'TDI] CPUID registrlarini talqin qilish
+
+--- RAM, disk, xizmatlar
+[O'TDI] Chegaralar
+[O'TDI] Joy kam / qayta yuklash / xizmat o'chiq -> QISMAN
+[O'TDI] Hisobot yaratiladi
+
+--- [S1-S3] ISO va SHA-256
+[O'TDI] Mos media qabul qilinadi
+[O'TDI] [S1] Noto'g'ri ISO: arxitektura, til, nashr, Windows 10
+[O'TDI] [S2] Buzilgan ISO: kesilgan WIM, WIM emas, fayllar yo'q
+[O'TDI] Ma'lum SHA-256
+[O'TDI] [S3] Noto'g'ri SHA-256 / format / fayl yo'q
+
+--- Jismoniy disk qoidasi
+[O'TDI] Faqat boshqa jismoniy, virtual bo'lmagan disk
+
+--- [S10-S11] BitLocker
+[O'TDI] Xulosa: o'chiq, yoqilgan, to'xtatilgan, noma'lum
+
+--- [S12-S15] Zaxira
+[O'TDI] [S14] Joy yetmasa hech narsa yaratilmaydi
+[O'TDI] Manba yo'q / nisbiy / manba ichida
+[O'TDI] Zaxira, har bir fayl jurnalda
+[O'TDI] Qayta tekshirish va farq yo'q
+[O'TDI] Mavjud zaxira ustiga yozilmaydi
+[O'TDI] [S15] To'xtatilgan zaxira tayyor deb belgilanmaydi
+[O'TDI] Nusxalash paytida o'zgargan fayl aniqlanadi (zaxira yaroqsiz)
+[O'TDI] [S12] Zaxirada fayl yetishmaydi
+[O'TDI] [S13] Zaxira fayli o'zgargan
+[O'TDI] Manba o'zgarishi: hajm va vaqt bir xil bo'lsa ham SHA-256 ushlaydi
+[O'TDI] Xavfli yo'lli manifest rad etiladi
+
+--- [S16] Tiklash
+[O'TDI] To'liq tiklash va alohida hisobot
+[O'TDI] Mavjud papka / zaxira ichiga tiklanmaydi
+[O'TDI] Joy yetmasa boshlanmaydi
+[O'TDI] To'xtatilgan tiklash tayyor deb belgilanmaydi
+[O'TDI] [S16] Tiklash o'rtasida xato: aniq hisobot, natija yo'q
+
+--- Butun oqim (soxta muhit; haqiqiy Setup EMAS)
+[O'TDI] Muvaffaqiyatli oqim (Setup soxta)
+[O'TDI] Mos emas / UNKNOWN PC: ISO so'ralmaydi
+[O'TDI] Windows 7: o'rnatilmaydi, lekin zaxira olinadi
+[O'TDI] [S1] Oqimda noto'g'ri ISO: ISO uziladi
+[O'TDI] Oqimda noto'g'ri SHA-256 va imzo
+[O'TDI] Zaxirasiz o'rnatilmaydi
+[O'TDI] [S10] BitLocker yoqilgan: to'g'ri Identifier bilan davom etadi, ID jurnalga yozilmaydi
+[O'TDI] [S10] Noto'g'ri Identifier yoki kalit himoyachisi yo'q
+[O'TDI] [S11] BitLocker UNKNOWN -> boshlanmaydi
+[O'TDI] [S11] Scan paytida BitLocker noma'lum bo'lib qolsa to'xtaydi
+[O'TDI] [S14] Scan paytida joy tugasa to'xtaydi
+[O'TDI] Scan paytida manba o'zgarsa to'xtaydi
+[O'TDI] [S17] Compatibility Scan xatolari
+[O'TDI] ORNAT yozilmasa hech narsa bo'lmaydi
+[O'TDI] Setup ochilmasa holat 'xato'
+[O'TDI] [S18] RunOnce xatosi: jurnalda, tasdiqsiz o'rnatilmaydi
+[O'TDI] [S18] RunOnce ishlamagan: keyingi ishga tushirishda tugallanmagani aniqlanadi
+
+--- [S18] RunOnce yozilishi va nazorat bahosi
+[O'TDI] Nazorat fayllari nusxalanadi va RunOnce qayta o'qiladi
+[O'TDI] RunOnce yozish xatosi qaytariladi
+[O'TDI] Holat baholari: faqat bittasi muvaffaqiyat
+[O'TDI] Build yangi bo'lsa ham fayllar tekshirilmasa/farq bo'lsa kod 1
+
+--- [S19-S20] Modul yuklanmasligi va papka ko'chirilishi (alohida PowerShell jarayonida)
+[O'TDI] [S19] Modul yo'q -> aniq xato, kod 1
+[O'TDI] [S19] Buzilgan modul -> aniq xato, kod 1
+[O'TDI] [S20] Bo'shliqli yangi joyga ko'chirilgan dastur ishlaydi
+
+--- Platforma
+[O'TDI] Imzo: yaroqli qabul, imzosiz rad
+[O'TKAZILDI: Windows kerak] Haqiqiy diagnostika (faqat o'qish)
+[O'TKAZILDI: Windows kerak] Haqiqiy BitLocker so'rovi yiqilmaydi
+[O'TKAZILDI: Windows kerak] Foydalanuvchi papkalari
+
+NATIJA: o'tdi 86, xato 0, o'tkazib yuborildi 5
+Sinov qilinmaydi: haqiqiy Setup, ISO ulash, Authenticode, RunOnce ishga tushishi, qayta yuklash, icacls, BAT/UAC.

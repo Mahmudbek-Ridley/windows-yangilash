@@ -1,0 +1,117 @@
+﻿V9: Show-Qamrov, Test-CpuQoshimcha ва бошқа ўзгартишлар PS 2.0 синтаксисида ёзилган
+деб кўздан кечирилди; 2.0/3.0/5.1 нинг бирортасида ИШГА ТУШИРИЛМАГАН.
+
+HAR BIR FUNKSIYANING POWERSHELL MOSLIGI (kod AST sidan avtomatik tuzilgan)
+Minimal = statik tahlil bo'yicha sintaksis/buyruqlar talabi. PowerShell 2.0, 3.0 va 5.1 da
+BIRORTA funksiya ishga tushirib SINALMAGAN. Sinov faqat PowerShell 7.4 (Linux) da.
+
+== cpu.psm1
+  Get-TozaCpuNomi              2.0 (statik)
+  Get-IntelHolat               2.0 (statik)
+  Get-AmdHolat                 2.0 (statik)
+  Get-CpuRoyxat                2.0 (statik)
+== diagnostika.psm1
+  Test-Admin                   2.0 (statik)
+  Initialize-Native            2.0 (statik)
+  Initialize-Cpuid             2.0 (statik)
+  ConvertFrom-Cpuid            2.0 (statik)
+  Get-BitHolat                 2.0 (statik)
+  Get-SecureBootHolat          2.0 (statik)
+  Get-TpmHolat                 2.0 (statik)
+  New-BoshTizim                2.0 (statik)
+  Get-Xizmatlar                2.0 (statik)
+  Get-Litsenziya               2.0 (statik)
+  Get-Tizim                    2.0; Confirm-SecureBootUEFI, Get-Tpm faqat mavjud bo'lsa (3.0+), aks holda UNKNOWN
+  New-Talab                    2.0 (statik)
+  Get-Baho                     2.0 (statik)
+  Get-RamHolat                 2.0 (statik)
+  Get-DiskHolat                2.0 (statik)
+  Get-Natija                   2.0 (statik)
+  Get-UmumiyTalablar           2.0 (statik)
+  ConvertTo-Holat              2.0 (statik)
+  Get-Moslik                   2.0 (statik)
+  Get-WindowsNomi              2.0 (statik)
+  New-Qator                    2.0 (statik)
+  Get-Hisobot                  2.0 (statik)
+== ilova.psm1
+  Get-SkanIzohi                2.0 (statik)
+  Get-DiskXatosi               2.0 (statik)
+  Get-BitLockerXulosa          2.0 (statik)
+  Get-ShifrlanganDisklar       2.0 (statik)
+  Show-BitLocker               2.0 (statik)
+  Confirm-TiklashKaliti        2.0 (statik)
+  Get-Tayyorlik                2.0 (statik)
+  B                            2.0 (statik)
+  Stop-Yangilash               2.0 (statik)
+  Write-M                      2.0 (statik)
+  Write-J                      2.0 (statik)
+  Read-Matn                    2.0 (statik)
+  Test-Ha                      2.0 (statik)
+  Show-Royxat                  2.0 (statik)
+  Show-Hisobot                 2.0 (statik)
+  Invoke-ZaxiraBosqichi        2.0 (statik)
+  Invoke-Oqim                  2.0 (statik)
+  Start-Yangilash              2.0 (statik)
+== iso.psm1
+  Read-Aniq                    2.0 (statik)
+  Read-ResSarlavha             2.0 (statik)
+  Get-WimMalumot               2.0 (statik)
+  Q                            2.0 (statik)
+  Get-MediaMalumot             2.0 (statik)
+  Get-MosTahrirlar             2.0 (statik)
+  Test-MediaMoslik             2.0 (statik)
+== nazorat.ps1
+  (skript)  minimal 2.0 (statik)
+== platforma.psm1
+  Get-DiskRaqamlari            2.0 (statik)
+  Get-FoydalanuvchiPapkalari   2.0 (statik)
+  Initialize-DataDir           2.0 (statik)
+  Open-Iso                     3.0 / Windows 8+ (Mount-DiskImage); 2.0 da ISHLAMAYDI, xato qaytaradi
+  Test-Imzo                    2.0 (statik)
+  Get-BitLockerHolati          2.0 (statik)
+  Register-Nazorat             2.0 (statik)
+  Get-OxirgiYuklash            2.0 (statik)
+  Test-SetupIshlayapti         2.0 (statik)
+  Start-SetupOrnatish          2.0 (statik)
+  New-Muhit                    2.0 (statik); ichidagi Uzish amali Dismount-DiskImage: 3.0+
+== tiklash.ps1
+  (skript)  minimal 2.0 (statik)
+== xavfsizlik.psm1
+  Get-Sha256                   2.0 (statik)
+  Test-Xesh                    2.0 (statik)
+  Test-Joy                     2.0 (statik)
+  Test-ToliqYol                2.0 (statik)
+  Test-Ichida                  2.0 (statik)
+  Test-TizimHavola             2.0 (statik)
+  Get-FaylRoyxati              2.0 (statik)
+  Get-TozaManbalar             2.0 (statik)
+  New-Yozuvchi                 2.0 (statik)
+  Write-Belgi                  2.0 (statik)
+  New-Zaxira                   2.0 (statik)
+  Natija                       2.0 (statik)
+  Test-XavfliNisbiy            2.0 (statik)
+  Test-Zaxira                  2.0 (statik)
+  Get-ZaxiraFarqi              2.0 (statik)
+  Restore-Zaxira               2.0 (statik)
+  Write-Jurnal                 2.0 (statik)
+  Set-Holat                    2.0 (statik)
+  Get-Holat                    2.0 (statik)
+  Get-HolatBaho                2.0 (statik)
+  Get-NazoratNatija            2.0 (statik)
+== yangilash.ps1
+  (skript)  minimal 2.0 (statik)
+== yukla.ps1
+  Import-Yv6Modullar           2.0 (statik)
+
+== V6.2 ДА ҚЎШИЛГАН (статик баҳо, ишга туширилмаган)
+  Test-CpuidKengaytma          2.0 (статик)
+  Ogoh (Get-Tizim ичида)       2.0 (статик)
+  Test-SwmQismlari             2.0 (статик)
+  Write-TiklashXato            2.0 (статик)
+Юқоридаги "PowerShell 7.4 (Linux) да синалган" изоҳи V6.1 га тегишли.
+
+== V7 ДА ҚЎШИЛГАН (статик баҳо; PowerShell 2.0/3.0/5.1 да СИНАЛМАГАН)
+  Grant-Oqish                  2.0 (статик)
+  Test-VirtualDisk             2.0 (статик)
+  Get-BitLockerIz              2.0 (статик)
+V7 тестлари фақат PowerShell 7.4.6 (Linux) да ўтказилган.

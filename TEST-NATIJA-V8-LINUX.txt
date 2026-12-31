@@ -1,0 +1,208 @@
+﻿DIQQAT: BU LINUX SINOVI (PowerShell 7.4.6), WINDOWS SINOVI EMAS. Soxta WMI/Setup ishlatilgan.
+Sinov: 12/26/2026 07:13:14
+PowerShell: 7.4.6; OS: Unix 6.18.44.5705
+
+--- Statik tekshiruvlar
+[O'TDI] Sintaksis: cpu.psm1
+[O'TDI] Sintaksis: diagnostika.psm1
+[O'TDI] Sintaksis: ilova.psm1
+[O'TDI] Sintaksis: iso.psm1
+[O'TDI] Sintaksis: nazorat.ps1
+[O'TDI] Sintaksis: platforma.psm1
+[O'TDI] Sintaksis: tekshiruv.ps1
+[O'TDI] Sintaksis: tiklash.ps1
+[O'TDI] Sintaksis: xavfsizlik.psm1
+[O'TDI] Sintaksis: yangilash.ps1
+[O'TDI] Sintaksis: yukla.ps1
+[O'TDI] PowerShell 2.0 da yo'q konstruksiyalar ishlatilmagan (statik qidiruv)
+
+--- Modullar va C#
+[O'TDI] Modullar takror yuklanadi
+[O'TDI] native.cs kompilyatsiyasi va takror chaqiruv
+[O'TDI] cpuid.cs kompilyatsiyasi
+[O'TKAZILDI: Windows kerak] kernel32: SSE2 va firmware kodi
+[O'TKAZILDI: Windows kerak] CPUID haqiqiy bajarilishi (SSE2 belgisi)
+
+--- Windows versiyalari va rasmiy yo'l
+[O'TDI] Windows 10 -> Windows 11
+[O'TDI] Windows 7: o'rnatish yo'li yo'q, apparat bahosi bor
+[O'TDI] Windows 8, 8.1, 11, Server, noma'lum: maqsad yo'q
+[O'TDI] 32-bit va eski build rad etiladi
+
+--- [S4-S5] TPM
+[O'TDI] So'rov xatosi 'TPM yo'q' deb hisoblanmaydi
+[O'TDI] Muvaffaqiyatli bo'sh so'rov -> yo'q; Windows 7 da UNKNOWN
+[O'TDI] Versiya, 2.0, Enabled, Ready alohida
+[O'TDI] [S4] TPM mavjud emas -> QISMAN MOS
+[O'TDI] [S5] TPM UNKNOWN -> ANIQLANMADI
+[O'TDI] TPM 1.2 -> MOS EMAS
+
+--- [S6-S7] Secure Boot
+[O'TDI] UEFI: yoqilgan / o'chiq / qo'llamaydi / noma'lum
+[O'TDI] Cmdlet va reyestr manbalari
+[O'TDI] Legacy BIOS va noma'lum firmware
+[O'TDI] [S6] Secure Boot o'chiq, imkoniyat bor -> MOS
+[O'TDI] [S7] Secure Boot UNKNOWN -> ANIQLANMADI
+
+--- [S8-S9] CPU (rasmiy sahifalardagi qoidalar)
+[O'TDI] CPU jadvali (25 model)
+[O'TDI] [S8] Qo'llab-quvvatlanmaydigan CPU -> MOS EMAS
+[O'TDI] [S9] Noma'lum CPU -> ANIQLANMADI, maqsad bo'lsa ham to'siq bor
+[O'TDI] POPCNT yo'q -> MOS EMAS; noma'lum -> ANIQLANMADI
+[O'TDI] CPUID registrlarini talqin qilish
+
+--- RAM, disk, xizmatlar
+[O'TDI] Chegaralar
+[O'TDI] Joy kam / qayta yuklash / xizmat o'chiq -> QISMAN
+[O'TDI] Hisobot yaratiladi
+
+--- [S1-S3] ISO va SHA-256
+[O'TDI] Mos media qabul qilinadi
+[O'TDI] [S1] Noto'g'ri ISO: arxitektura, til, nashr, Windows 10
+[O'TDI] [S2] Buzilgan ISO: kesilgan WIM, WIM emas, fayllar yo'q
+[O'TDI] Ma'lum SHA-256
+[O'TDI] [S3] Noto'g'ri SHA-256 / format / fayl yo'q
+
+--- Jismoniy disk qoidasi
+[O'TDI] Faqat boshqa jismoniy, virtual bo'lmagan disk
+
+--- [S10-S11] BitLocker
+[O'TDI] Xulosa: o'chiq, yoqilgan, to'xtatilgan, noma'lum
+
+--- [S12-S15] Zaxira
+[O'TDI] [S14] Joy yetmasa hech narsa yaratilmaydi
+[O'TDI] Manba yo'q / nisbiy / manba ichida
+[O'TDI] Zaxira, har bir fayl jurnalda
+[O'TDI] Qayta tekshirish va farq yo'q
+[O'TDI] Mavjud zaxira ustiga yozilmaydi
+[O'TDI] [S15] To'xtatilgan zaxira tayyor deb belgilanmaydi
+[O'TDI] Nusxalash paytida o'zgargan fayl aniqlanadi (zaxira yaroqsiz)
+[O'TDI] [S12] Zaxirada fayl yetishmaydi
+[O'TDI] [S13] Zaxira fayli o'zgargan
+[O'TDI] Manba o'zgarishi: hajm va vaqt bir xil bo'lsa ham SHA-256 ushlaydi
+[O'TDI] Xavfli yo'lli manifest rad etiladi
+
+--- [S16] Tiklash
+[O'TDI] To'liq tiklash va alohida hisobot
+[O'TDI] Mavjud papka / zaxira ichiga tiklanmaydi
+[O'TDI] Joy yetmasa boshlanmaydi
+[O'TDI] To'xtatilgan tiklash tayyor deb belgilanmaydi
+[O'TDI] [S16] Tiklash o'rtasida xato: aniq hisobot, natija yo'q
+
+--- Butun oqim (soxta muhit; haqiqiy Setup EMAS)
+[O'TDI] Muvaffaqiyatli oqim (Setup soxta)
+[O'TDI] Mos emas / UNKNOWN PC: ISO so'ralmaydi
+[O'TDI] Windows 7: o'rnatilmaydi, lekin zaxira olinadi
+[O'TDI] [S1] Oqimda noto'g'ri ISO: ISO uziladi
+[O'TDI] Oqimda noto'g'ri SHA-256 va imzo
+[O'TDI] Zaxirasiz o'rnatilmaydi
+[O'TDI] [S10] BitLocker yoqilgan: to'g'ri Identifier bilan davom etadi, ID jurnalga yozilmaydi
+[O'TDI] [S10] Noto'g'ri Identifier yoki kalit himoyachisi yo'q
+[O'TDI] [S11] BitLocker UNKNOWN -> boshlanmaydi
+[O'TDI] [S11] Scan paytida BitLocker noma'lum bo'lib qolsa to'xtaydi
+[O'TDI] [S14] Scan paytida joy tugasa to'xtaydi
+[O'TDI] Scan paytida manba o'zgarsa to'xtaydi
+[O'TDI] [S17] Compatibility Scan xatolari
+[O'TDI] ORNAT yozilmasa hech narsa bo'lmaydi
+[O'TDI] Setup ochilmasa holat 'xato'
+[O'TDI] [S18] RunOnce xatosi: jurnalda, tasdiqsiz o'rnatilmaydi
+[O'TDI] [S18] RunOnce ishlamagan: keyingi ishga tushirishda tugallanmagani aniqlanadi
+
+--- [S18] RunOnce yozilishi va nazorat bahosi
+[O'TDI] Nazorat fayllari nusxalanadi va RunOnce qayta o'qiladi
+[O'TDI] RunOnce yozish xatosi qaytariladi
+[O'TDI] Holat baholari: faqat bittasi muvaffaqiyat
+[O'TDI] Build yangi bo'lsa ham fayllar tekshirilmasa/farq bo'lsa kod 1
+
+--- [S19-S20] Modul yuklanmasligi va papka ko'chirilishi (alohida PowerShell jarayonida)
+[O'TDI] [S19] Modul yo'q -> aniq xato, kod 1
+[O'TDI] [S19] Buzilgan modul -> aniq xato, kod 1
+[O'TDI] [S20] Bo'shliqli yangi joyga ko'chirilgan dastur ishlaydi
+
+--- V6.2: cpu.psm1
+[O'TDI] Xeon W-2400/3400, 4-5 avlod Scalable, Z1 Extreme
+[O'TDI] Pentium 44xxU avtomatik rad etilmaydi; eski Pentium rad etiladi
+
+--- V6.2: diagnostika.psm1
+[O'TDI] CPUID kengaytirilgan leaf chegarasi
+[O'TDI] 64-bit CPU + 32-bit Windows: model tekshiriladi, o'rnatish yo'q
+[O'TDI] Diagnostika ogohlantirishlari hisobotga tushadi
+
+--- V6.2: iso.psm1
+[O'TDI] SWM: to'liq to'plam qabul; yo'q qism, boshqa GUID, takror raqam rad
+[O'TDI] Pro Workstation / Pro Education nashrlari o'z nashriga mos
+
+--- V6.2: xavfsizlik.psm1
+[O'TKAZILDI: Windows kerak] Disk ildizi slashsiz ham ildiz deb olinadi
+[O'TDI] Tiklash mavjud hisobot faylini ustidan yozmaydi
+
+--- V6.2: ilova.psm1 (soxta muhit)
+[O'TDI] Boshqa hisobda UAC: tasdiqsiz zaxira boshlanmaydi
+[O'TDI] Boshqa hisob tasdiqlansa davom etadi
+[O'TDI] ORNAT paytida BitLocker UNKNOWN bo'lsa o'rnatilmaydi
+[O'TDI] ORNAT paytida quvvat uzilsa o'rnatilmaydi
+
+--- V6.2: yukla.ps1 va BAT
+[O'TDI] [ ] belgili papka: aniq xato
+[O'TDI] BAT fayllar: ASCII va CRLF
+
+--- Platforma
+[O'TDI] Imzo: yaroqli qabul, imzosiz rad
+[O'TDI] Imzo: CN ichidagi soxta 'O=Microsoft' rad etiladi
+[O'TKAZILDI: Windows kerak] Setup darhol xato kodi bilan yopilsa aniqlanadi
+[O'TKAZILDI: Windows kerak] Setup kod 0 bilan jarayonsiz yopilsa ham xato
+[O'TKAZILDI: Windows kerak] Haqiqiy diagnostika (faqat o'qish)
+[O'TKAZILDI: Windows kerak] Haqiqiy BitLocker so'rovi yiqilmaydi
+[O'TKAZILDI: Windows kerak] Foydalanuvchi papkalari
+
+--- V7: haqiqiy diagnostika kodi, soxta WMI/reyestr (haqiqiy Windows EMAS)
+[O'TDI] Aniqlash: 6.1.7601 -> Windows 7 SP1
+[O'TDI] Aniqlash: 6.1.7600 -> Windows 7 (SP1 o'rnatilmagan)
+[O'TDI] Aniqlash: 6.2.9200 -> Windows 8
+[O'TDI] Aniqlash: 6.3.9600 -> Windows 8.1
+[O'TDI] Aniqlash: 10.0.19045 -> Windows 10
+[O'TDI] Aniqlash: 10.0.26100 -> Windows 11
+[O'TDI] Windows 7/8/8.1: maqsad yo'q, toza o'rnatish ogohlantirishi bor
+[O'TDI] 32-bit OS / 64-bit OS / 32-bit jarayon (WOW64)
+[O'TDI] UEFI va Legacy BIOS
+[O'TDI] Secure Boot yoqilgan / o'chiq / noma'lum
+[O'TDI] TPM 2.0 bor / 1.2 / yo'q; Windows 7 da ko'rinmasa UNKNOWN
+[O'TDI] Protsessor arxitekturasi bo'sh bo'lsa x86 deb taxmin qilinmaydi
+[O'TDI] Disk ma'lumoti bo'sh bo'lsa bo'sh joy UNKNOWN (0 GB emas)
+[O'TDI] WMI umuman ishlamasa natija ANIQLANMADI, maqsad yo'q
+[O'TDI] BitLocker yoqilgan va o'chirilgan (platforma kodi)
+[O'TDI] Virtual disk / Storage Spaces / model o'qilmadi -> rad
+
+--- V7: regressiyalar
+[O'TDI] 7-avlod Pentium 44xx avtomatik 'mos' emas; Pentium Silver N5000 mos
+[O'TDI] boot.wim buzilgan bo'lsa media rad etiladi
+[O'TDI] Manifestda '.. ' yo'li rad etiladi
+[O'TDI] UNC va disk ildiziga tiklash rad etiladi
+[O'TDI] Bo'sh holat fayli 'oldingi urinish' hisoblanmaydi
+[O'TDI] Tasdiqdan keyin BitLocker o'zgarsa (yangi kalit ID) o'rnatilmaydi
+[O'TDI] ORNAT paytida BitLocker o'chirilsa ham to'xtaydi
+[O'TDI] ORNAT paytida joy tugasa to'xtaydi
+[O'TDI] ORNAT paytida yangi fayl paydo bo'lsa to'xtaydi
+
+--- V7: jarayonning o'rtada o'ldirilishi (alohida jarayon)
+[O'TDI] Zaxira o'rtasida jarayon o'ldirilsa, natija zaxira hisoblanmaydi; manba butun
+[O'TDI] Kirillcha/maxsus belgili papka: zaxira, tekshirish, tiklash
+[O'TDI] Tiklash o'rtasida jarayon o'ldirilsa, tayyor papka paydo bo'lmaydi
+
+--- V7: Setup ishga tushishi (soxta Start-Process)
+[O'TDI] Ochilmadi / xato kodi / kod 0 jarayonsiz / allaqachon ishlayapti
+
+--- V7: qayta yuklashdan keyin nazorat.ps1 (soxta WMI, haqiqiy reboot EMAS)
+[O'TDI] Build yangilangan va fayllar joyida -> kod 0
+[O'TDI] Build o'zgarmagan -> kod 1, TASDIQLANMADI
+
+--- V8: bir martalik yozuv va nazorat tuzatishlari
+[O'TDI] Yozuv: muvaffaqiyatsiz nazoratda chiqmaydi va belgi yaratilmaydi
+[O'TDI] Yozuv: ikkinchi muvaffaqiyatli nazoratda takrorlanmaydi
+[O'TDI] Yozuv: birinchi muvaffaqiyatda bir marta, eng oxirida
+[O'TDI] Yozuv: oddiy tekshiruv oqimida (yangilash.ps1 modullari) yo'q
+[O'TDI] desktop.ini / Thumbs.db o'zgarishi nazoratni yiqitmaydi; o'rnatishdan oldin esa aniqlanadi
+[O'TDI] Uzun nazorat ro'yxatida ham YAKUN qatori ekranda
+
+NATIJA: o'tdi 138, xato 0, o'tkazib yuborildi 8
+Sinov qilinmaydi: haqiqiy Setup, ISO ulash, Authenticode, RunOnce ishga tushishi, qayta yuklash, icacls, BAT/UAC.

@@ -1,0 +1,19 @@
+﻿ВЕРСИЯЛАР БЎЙИЧА (код мантиғи; реал синов йўқ)
+
+Windows 7 SP1 x86/x64 (PowerShell 2.0, синалмаган): диагностика, захира, тиклаш,
+  талаблар MOS бўлса Windows 10 ўрнатиш (ISO қўлда очилади). SP1 сиз: ўрнатиш йўқ.
+  Secure Boot/UEFI firmware сўрови орқали; TPM 2.0 кўринмаслиги мумкин (UNKNOWN);
+  CPU белгилари CPUID орқали. Захира учун администратор тавсия этилади.
+Windows 8 / 8.1: диагностика, захира, тиклаш. Ўрнатиш йўқ.
+Windows 10 2004+ x64: барча талаб MOS бўлса Windows 11 ўрнатиш.
+Windows 10 эски ёки 32-bit, ARM64, Server: ўрнатиш йўқ.
+Windows 11: диагностика ва захира.
+
+Тоза ўрнатиш орқали ўтиш (бу дастур бажармайди): захира олинг,
+тиклашни синанг, кейин янги компьютер ёки тоза ўрнатиш (дискни тозалайди!)
+ҳақида мутахассис билан қарор қилинг.
+
+Манбалар:
+https://support.microsoft.com/help/3080351
+https://learn.microsoft.com/windows-hardware/design/minimum/supported/windows-11-supported-intel-processors
+https://learn.microsoft.com/windows-hardware/design/minimum/supported/windows-11-supported-amd-processors
